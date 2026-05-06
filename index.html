@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Pedidos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <h1>Visão Geral dos Pedidos</h1>
+
+  <!-- TOPO -->
+  <div class="cards-top">
+
+    <div class="card-info">
+      🛒
+      <div>
+        <strong>Novos Pedidos</strong><br>
+        1 Unidade
+      </div>
+    </div>
+
+    <div class="card-info">
+      📦
+      <div>
+        <strong>Pedidos a Enviar</strong><br>
+        + 2 Unidades
+      </div>
+    </div>
+
+    <div class="card-info">
+      💲
+      <div>
+        <strong>Pedidos Entregues (Mês)</strong><br>
+        12 Unidades
+      </div>
+    </div>
+
+  </div>
+
+  <!-- MEIO -->
+  <div class="main-grid">
+
+    <!-- LISTA -->
+    <div class="box">
+      <h3>Lista de Pedidos</h3>
+
+      <div class="table">
+
+        <div class="row header">
+          <span>N° Pedido</span>
+          <span>Clientes</span>
+          <span>Status</span>
+        </div>
+
+        <div class="row">
+          <span>1234</span>
+          <span>Maria</span>
+          <span class="badge blue">Pago</span>
+        </div>
+
+        <div class="row">
+          <span>1234y</span>
+          <span>José</span>
+          <span class="badge yellow">Processando</span>
+        </div>
+
+        <div class="row">
+          <span>4535435</span>
+          <span>Ana</span>
+          <span class="badge green">Enviado</span>
+        </div>
+
+      </div>
+
+      <div class="actions">
+        <span>Ações rápidas</span>
+        <span>✏️ 🗑️</span>
+      </div>
+    </div>
+
+    <!-- DETALHE -->
+    <div class="box">
+      <h3>Detalhe do Pedido #1234</h3>
+
+      <div class="table">
+
+        <div class="row header">
+          <span>Produtos</span>
+          <span>Preço</span>
+          <span>Quantidade</span>
+        </div>
+
+        <div class="row">
+          <span>Produto 1</span>
+          <span>R$ 24</span>
+          <span>70</span>
+        </div>
+
+        <div class="row">
+          <span>Produto 2</span>
+          <span>R$ 40</span>
+          <span>20</span>
+        </div>
+
+      </div>
+
+      <div class="total">Total: R$64</div>
+
+      <div class="status">
+        <span class="badge gray">Status</span>
+        <span class="badge yellow">Processando</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- BAIXO -->
+  <div class="bottom-grid">
+
+    <!-- FORM -->
+    <div class="box">
+      <h3>Processar novo pedido</h3>
+
+      <div class="form">
+
+        <div>
+          <label>Cliente</label>
+          <select></select>
+
+          <label style="margin-top:10px;">Endereço</label>
+          <select></select>
+        </div>
+
+        <div>
+          <label>Itens</label>
+          <div class="input"></div>
+
+          <button class="btn-primary">Criar pedido</button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- AÇÕES -->
+    <div class="box side-actions">
+
+      <button class="btn-blue">Finalizar pedido</button>
+      <button class="btn-gray">Cancelar</button>
+
+      <div class="help">
+        ❓ Central de Ajuda<br><br>
+        ➕ Lembrar-me
+      </div>
+
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>

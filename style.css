@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+  
+  body {
+    background: #e5e5e5;
+  }
+  
+  /* Container FULL */
+  .container {
+    width: 100%;
+    min-height: 100vh;
+    padding: 20px 30px;
+  }
+  
+  /* Título */
+  h1 {
+    margin-bottom: 20px;
+  }
+  
+  /* ===== TOPO ===== */
+  .cards-top {
+    display: grid;
+    grid-template-columns: repeat(3, 260px);
+    gap: 20px;
+    margin-bottom: 20px;
+  }
+  
+  .card-info {
+    background: #cfcfcf;
+    padding: 15px;
+    border-radius: 12px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  /* ===== GRID PRINCIPAL ===== */
+  .main-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 20px;
+    margin-bottom: 20px;
+  }
+  
+  /* BOX padrão */
+  .box {
+    background: #bdbdbd;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  /* ===== TABELA ===== */
+  .table {
+    margin-top: 15px;
+  }
+  
+  .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 10px 0;
+    align-items: center;
+  }
+  
+  .header {
+    font-weight: bold;
+  }
+  
+  /* BADGES */
+  .badge {
+    padding: 5px 12px;
+    border-radius: 10px;
+    width: fit-content;
+  }
+  
+  .blue { background: #5fa8ff; }
+  .yellow { background: #d6d64f; }
+  .green { background: #4caf50; color: white; }
+  .gray { background: #ddd; }
+  
+  /* AÇÕES */
+  .actions {
+    margin-top: 15px;
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  /* DETALHE */
+  .total {
+    margin-top: 20px;
+    text-align: right;
+  }
+  
+  .status {
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+  }
+  
+  /* ===== PARTE DE BAIXO ===== */
+  .bottom-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 20px;
+  }
+  
+  /* FORM */
+  .form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-top: 10px;
+  }
+  
+  .form label {
+    display: block;
+    margin-bottom: 5px;
+  }
+  
+  select, .input {
+    width: 100%;
+    height: 35px;
+    border-radius: 8px;
+    border: none;
+    background: #eee;
+  }
+  
+  .input {
+    height: 80px;
+  }
+  
+  /* BOTÕES */
+  .btn-primary {
+    margin-top: 10px;
+    padding: 10px;
+    background: #070c96;
+    color: white;
+    border: none;
+    border-radius: 8px;
+  }
+  
+  .side-actions button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    margin-bottom: 10px;
+  }
+  
+  .btn-blue {
+    background: #5fa8ff;
+    color: white;
+  }
+  
+  .btn-gray {
+    background: #ddd;
+  }
+  
+  /* HELP */
+  .help {
+    margin-top: 15px;
+    font-size: 14px;
+  }
